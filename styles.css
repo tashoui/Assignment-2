@@ -1,0 +1,93 @@
+/* Reset default margins and padding */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    height: 100%;
+    font-family: 'Google Sans Code', sans-serif;
+    color: white;
+    background-color: #000;
+}
+
+/* Poster Container */
+.poster-container {
+    position: relative;
+    width: 100%;
+    max-width: 95vw;
+    margin: 0 auto;
+}
+
+/* Poster Image */
+.poster-image {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* -----------------------------
+   TAGLINE POSITION (top)
+   ----------------------------- */
+#tagline-overlay {
+    position: absolute;
+    top: 6%;                  /* adjust height */
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100%;
+    text-align: center;
+    pointer-events: none;
+}
+
+#tagline {
+    font-size: 2.8em;
+    font-family: 'Mountains of Christmas';
+    text-shadow: 3px 3px 10px rgba(0, 0, 0, 1);
+}
+
+/* -----------------------------
+   BOTTOM TEXT (below boots)
+   ----------------------------- */
+#bottom-overlay {
+    position: absolute;
+    bottom: 6%;             /* ⬅ Move this to place text lower/higher */
+    left: 50%;
+    transform: translateX(-50%);
+    width: 90%;
+    text-align: center;
+    pointer-events: none;
+}
+
+/* Credits Above Title */
+.credits {
+    font-size: 1.1em;
+    margin-bottom: 20px;
+    text-shadow: 1px 1px 5px rgba(0, 0, 0, 0.8);
+}
+
+/* Coraline Title */
+.title {
+    font-size: 4.5em;
+    margin-bottom: 25px;
+    font-family: 'Ruge Boogie', cursive;
+    text-shadow: 4px 4px 12px rgba(0, 0, 0, 1);
+}
+
+.coraline {
+    color: #00CED1;
+    font-weight: bold;
+}
+
+/* Bottom-most Credits */
+.bottom-credits {
+    font-size: 1.1em;
+    line-height: 1.4;
+    text-shadow: 1px 1px 5px rgba(0, 0, 0, 0.8);
+}
+
+/* Link Style */
+.coraline-link {
+    text-decoration: none;
+    color: inherit;
+}
